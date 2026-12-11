@@ -1,2 +1,2 @@
 npm install express
-npm install --save-dev typescript ts-node-dev @types/express @types/node
+npm install --save-dev typescript tsx @types/express @types/node
